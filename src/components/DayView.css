@@ -1,0 +1,99 @@
+.day-view-container {
+  height: 100%;
+  background-color: #000000;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+}
+
+.day-view-content {
+  padding: 16px;
+  padding-bottom: 32px;
+}
+
+.day-view-header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.day-view-date-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.day-view-chevron-button {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.day-view-chevron-button:disabled,
+.day-view-chevron-button-disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.day-view-chevron {
+  font-size: 32px;
+  color: #d4af37;
+  font-weight: 300;
+  line-height: 32px;
+}
+
+.day-view-chevron-disabled {
+  color: #444444;
+}
+
+.day-view-date-text {
+  flex: 1;
+  font-size: 24px;
+  font-weight: 300;
+  color: #ffffff;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+.day-view-remaining-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.day-view-remaining-label {
+  font-size: 16px;
+  color: #888888;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.day-view-remaining-value {
+  font-size: 24px;
+  font-weight: 300;
+  letter-spacing: -0.5px;
+}
+
+.day-view-remaining-positive {
+  color: #d4af37;
+}
+
+.day-view-remaining-negative {
+  color: #dc3545;
+}

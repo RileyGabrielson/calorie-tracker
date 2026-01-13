@@ -1,0 +1,68 @@
+.meal-list-container {
+  margin-bottom: 24px;
+}
+
+.meal-list-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.meal-list-title {
+  font-size: 18px;
+  font-weight: 300;
+  color: #ffffff;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.meal-list-calories-total {
+  font-size: 13px;
+  color: #d4af37;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.meal-list-add-button {
+  background-color: #1a1a1a;
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid #d4af37;
+  cursor: pointer;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.meal-list-add-button:hover {
+  background-color: #2a2a2a;
+}
+
+.meal-list-add-button-text {
+  color: #d4af37;
+  font-size: 14px;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.meal-list-items {
+  display: flex;
+  flex-direction: column;
+}
+
+.meal-list-empty-container {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meal-list-empty-text {
+  color: #444444;
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}

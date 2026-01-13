@@ -1,0 +1,84 @@
+.food-item-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #0a0a0a;
+  border-radius: 0;
+  margin-bottom: 1px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.food-item-name-input {
+  flex: 1;
+  font-size: 16px;
+  color: #ffffff;
+  margin-right: 12px;
+  font-weight: 300;
+  letter-spacing: 0.3px;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.food-item-name-input::placeholder {
+  color: #444444;
+}
+
+.food-item-calories-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.food-item-calories-input {
+  width: 60px;
+  font-size: 16px;
+  color: #ffffff;
+  text-align: right;
+  margin-right: 4px;
+  font-weight: 300;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.food-item-calories-input::placeholder {
+  color: #444444;
+}
+
+.food-item-calories-label {
+  font-size: 13px;
+  color: #666666;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.food-item-delete-button {
+  width: 28px;
+  height: 28px;
+  border-radius: 0;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #2a2a2a;
+  cursor: pointer;
+  padding: 0;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.food-item-delete-button:hover {
+  border-color: #444444;
+}
+
+.food-item-delete-button-text {
+  color: #888888;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 20px;
+}

@@ -1,0 +1,81 @@
+.goals-view-container {
+  height: 100%;
+  background-color: #000000;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+}
+
+.goals-view-content {
+  padding: 16px;
+  padding-bottom: 32px;
+}
+
+.goals-view-header {
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.goals-view-title {
+  font-size: 24px;
+  font-weight: 300;
+  color: #ffffff;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.goals-view-subtitle {
+  font-size: 14px;
+  font-weight: 300;
+  color: #666666;
+  letter-spacing: 0.5px;
+}
+
+.goals-view-goal-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.goals-view-day-label {
+  font-size: 16px;
+  font-weight: 300;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+.goals-view-input-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.goals-view-input {
+  width: 100px;
+  font-size: 16px;
+  color: #ffffff;
+  text-align: right;
+  margin-right: 8px;
+  font-weight: 300;
+  padding: 4px 8px;
+  background-color: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  outline: none;
+}
+
+.goals-view-input::placeholder {
+  color: #444444;
+}
+
+.goals-view-calories-label {
+  font-size: 14px;
+  color: #666666;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
